@@ -548,6 +548,7 @@ payload:
   - DOMAIN-SUFFIX,usma.edu
   - DOMAIN-SUFFIX,uspto.gov
   - DOMAIN-SUFFIX,ustream.tv
+  - DOMAIN-SUFFIX,us.sentry.io
   - DOMAIN-SUFFIX,v.gd
   - DOMAIN-SUFFIX,v2ex.co
   - DOMAIN-SUFFIX,v2ray.com
